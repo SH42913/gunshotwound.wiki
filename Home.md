@@ -53,15 +53,21 @@ you must create implementations for two interfaces:
 
 It will be connected to ped(including player's ped) and can update state every tick.
 
+
+
 - **IEnchancedPedFactory**
 
 ![](https://puu.sh/AcJER/dbc6a9aee4.png)
 
 It will create instance of your Enhanced Ped from PedConfig.
 
+
+
 After you need **add your factory to LoadFactories** method
 
 ![](https://puu.sh/AcKAX/fe0b11cb5e.png)
+
+You can see it on TestPeds-example.
 
 ## Default Hotkeys 
 K - Heal Yourself 
