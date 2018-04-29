@@ -1,11 +1,11 @@
 # GunShot Wound
 
-This mod is based on the SOB's idea and inspired by his mod Extreme Difficulty Health Realism. 
-But it's fully my mod, from the SOB's mod i used only idea and some text-strings. 
+This mod is based on the SOB's idea and inspired by his mod Extreme Difficulty Health Realism.
+
 Also i used mechanics(not code) from Paramedics Heal Player by ianw240.
 
 ## Description 
-My script has wounding and bleeding system that totally changes gameplay and make it more realistic and hardcore.
+My script add to GTA V wounding and bleeding system that totally changes gameplay and make it more realistic and hardcore.
 My mod totaly reworks health and armor system, other mods that change this is uncompatible with my mod.
 After the player is damaged, script identifies what body part damaged and what weapon made it happen. After this random select type of damage. 
 Different types of damage lead to different bleeding and wounds. For example, bullet can fly through you and leave superficial damage and some bleeding, but also bullet can punctured lung and it will be a deadly wound. 
@@ -53,7 +53,7 @@ you must create implementations for two interfaces:
 
 It will be connected to ped(including player's ped) and can update state every tick.
 
-
+***
 
 - **IEnchancedPedFactory**
 
@@ -61,7 +61,7 @@ It will be connected to ped(including player's ped) and can update state every t
 
 It will create instance of your Enhanced Ped from PedConfig.
 
-
+***
 
 After you need **add your factory to LoadFactories** method
 
@@ -70,10 +70,10 @@ After you need **add your factory to LoadFactories** method
 You can see it on TestPeds-example.
 
 ## Default Hotkeys 
-K - Heal Yourself 
-J - Get/Remove Helmet 
-Multiply(*) on NumPad - On/Off Subtitles Status(like on 2 screenshot) 
-Divide(/) on NumPad - Check yourself. Generate notifications about wounds state.
+- K - Heal Yourself 
+- J - Get/Remove Helmet 
+- Multiply(*) on NumPad - On/Off Subtitles Status(like on 2 screenshot) 
+- Divide(/) on NumPad - Check yourself. Generate notifications about wounds state.
 
 ## How to install 
 1) Install ScriptHookVDotNet & ScriptHookV 
