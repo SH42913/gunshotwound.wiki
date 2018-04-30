@@ -6,7 +6,7 @@ Also i used mechanics(not code) from Paramedics Heal Player by ianw240.
 
 ## Description 
 My script add to GTA V wounding and bleeding system that totally changes gameplay and make it more realistic and hardcore.
-My mod totaly reworks health and armor system, other mods that change this is uncompatible with my mod.
+My mod totaly reworks health and armor system, other mods that change it is uncompatible with my mod.
 After the player is damaged, script identifies what body part damaged and what weapon made it happen. After this random select type of damage. 
 Different types of damage lead to different bleeding and wounds. For example, bullet can fly through you and leave superficial damage and some bleeding, but also bullet can punctured lung and it will be a deadly wound. 
 Damaged legs make you slow, and damaged arms make you hard to aim, damaged nerves make it both. 
@@ -24,7 +24,7 @@ Deadly wounds start death-timer, you move very slowly and if you will not get an
 
 Bleeding injuries of varying severity differ only how many health you loose. It doesn't change animation or something else. 
 Wounds and bleeding injuries can be healed by itself after some time, except deadly wounds and deadly bleeding. 
-Script's working with any damage. So simply сar accident can kill you like in IRL.
+Script's working with any damage. So simply сar accident or heavy hit on your head can kill you like in IRL.
 
 
 ## Additional Features 
